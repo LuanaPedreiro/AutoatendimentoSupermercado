@@ -530,12 +530,12 @@ while (opcao !== 0) {
             console.log('\n=== FINALIZAÇÃO DA COMPRA ===');
             console.log(mostrarCarrinho('ITENS DA COMPRA'));
 
-            console.log('Subtotal: R$ ' + total.toFixed(2));
+            console.log('Subtotal: R$ ' + total);
 
             console.log('Desconto: ' + (desconto * 100) + '%');
 
             console.log('Valor descontado: R$ ' +
-                (total * desconto).toFixed(2));
+                (total * desconto));
 
             console.log('TOTAL A PAGAR: R$ ' +
                 totalFinal);
