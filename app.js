@@ -64,9 +64,6 @@ for (let i = 0; i < nomes.length; i++) {
     proximoCodigo++;
 }
 
-// ==========================================
-// 2. ARRAYS DO CARRINHO
-// ==========================================
 
 let carrinhoCodigos = [];
 let carrinhoNomes = [];
