@@ -3,8 +3,6 @@
 // SISTEMA DE GERENCIAMENTO DE SUPERMERCADO
 // ==========================================
 
-// 1. CATÁLOGO DE PRODUTOS
-
 let codigos = [];
 
 let nomes = [
@@ -76,9 +74,6 @@ let carrinhoPrecos = [];
 let carrinhoQtds = [];
 let carrinhoCategorias = [];
 
-// ==========================================
-// 3. FUNÇÕES DE VALIDAÇÃO E CONSULTA
-// ==========================================
 
 function lerNumero(mensagem, minimo) {
     let valor = Number(prompt(mensagem));
@@ -91,7 +86,6 @@ function lerNumero(mensagem, minimo) {
     return valor;
 }
 
-// Buscar produto no catálogo
 
 function buscarProduto(codigo) {
     for (let i = 0; i < codigos.length; i++) {
@@ -103,7 +97,6 @@ function buscarProduto(codigo) {
     return -1;
 }
 
-// Buscar produto no carrinho
 
 function buscarCarrinho(codigo) {
     for (let i = 0; i < carrinhoCodigos.length; i++) {
@@ -115,9 +108,6 @@ function buscarCarrinho(codigo) {
     return -1;
 }
 
-// ==========================================
-// 4. CADASTRO E CONSULTA DE PRODUTOS
-// ==========================================
 
 function cadastrarProduto(nome, preco, categoria) {
     if (nome === '' || preco <= 0 || categoria === '') {
@@ -147,9 +137,6 @@ function consultarProduto(codigo) {
         ' | Categoria: ' + categorias[posicao];
 }
 
-// ==========================================
-// 5. ALTERAR E REMOVER PRODUTOS
-// ==========================================
 
 function alterarProduto(codigo, novoNome, novoPreco, novaCategoria) {
     let posicao = buscarProduto(codigo);
@@ -194,10 +181,6 @@ function removerProduto(codigo) {
 
     return true;
 }
-
-// ==========================================
-// 6. OPERAÇÕES DO CARRINHO
-// ==========================================
 
 function adicionarCarrinho(codigo, quantidade) {
     let posicao = buscarProduto(codigo);
@@ -245,9 +228,6 @@ function removerCarrinho(codigo) {
     return true;
 }
 
-// ==========================================
-// 7. EXIBIR CATÁLOGO E CARRINHO
-// ==========================================
 
 function mostrarCatalogo(titulo) {
     let resultado = '\n=== ' + titulo + ' ===\n';
@@ -283,9 +263,6 @@ function mostrarCarrinho(titulo) {
     return resultado;
 }
 
-// ==========================================
-// 8. CÁLCULOS E DESCONTOS
-// ==========================================
 
 function calcularSubtotal(preco, quantidade) {
     return preco * quantidade;
@@ -320,9 +297,6 @@ function calcularTotalFinal(total, desconto) {
     return total - (total * desconto);
 }
 
-// ==========================================
-// 9. RELATÓRIO ESTATÍSTICO
-// ==========================================
 
 function gerarRelatorio(titulo) {
     let resultado = '\n=== ' + titulo + ' ===\n';
@@ -403,10 +377,6 @@ function gerarRelatorio(titulo) {
 
     return resultado;
 }
-
-// ==========================================
-// 10. MENU PRINCIPAL
-// ==========================================
 
 let opcao = -1;
 
