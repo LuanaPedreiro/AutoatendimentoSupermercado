@@ -130,7 +130,7 @@ function consultarProduto(codigo) {
 
     return 'Código: ' + codigos[posicao] +
         ' | Produto: ' + nomes[posicao] +
-        ' | Preço: R$ ' + precos[posicao].toFixed(2) +
+        ' | Preço: R$ ' + precos[posicao] +
         ' | Categoria: ' + categorias[posicao];
 }
 
@@ -232,7 +232,7 @@ function mostrarCatalogo(titulo) {
     for (let i = 0; i < nomes.length; i++) {
         resultado += codigos[i] + ' - ' +
             nomes[i] + ' - R$ ' +
-            precos[i].toFixed(2) +
+            precos[i] +
             ' - ' + categorias[i] + '\n';
     }
 
@@ -254,7 +254,7 @@ function mostrarCarrinho(titulo) {
 
         resultado += carrinhoNomes[i] +
             ' | Quantidade: ' + carrinhoQtds[i] +
-            ' | Subtotal: R$ ' + subtotal.toFixed(2) + '\n';
+            ' | Subtotal: R$ ' + subtotal + '\n';
     }
 
     return resultado;
@@ -363,14 +363,14 @@ function gerarRelatorio(titulo) {
     let media = total / unidades;
 
     resultado += '\nTotal de unidades: ' + unidades;
-    resultado += '\nTotal da compra: R$ ' + total.toFixed(2);
-    resultado += '\nMédia por unidade: R$ ' + media.toFixed(2);
+    resultado += '\nTotal da compra: R$ ' + total;
+    resultado += '\nMédia por unidade: R$ ' + media;
 
     resultado += '\nMaior subtotal: ' + produtoMaior +
-        ' - R$ ' + maiorValor.toFixed(2);
+        ' - R$ ' + maiorValor;
 
     resultado += '\nMenor subtotal: ' + produtoMenor +
-        ' - R$ ' + menorValor.toFixed(2);
+        ' - R$ ' + menorValor;
 
     return resultado;
 }
@@ -538,7 +538,7 @@ while (opcao !== 0) {
                 (total * desconto).toFixed(2));
 
             console.log('TOTAL A PAGAR: R$ ' +
-                totalFinal.toFixed(2));
+                totalFinal);
 
             let confirmacao = prompt('Confirmar compra? (S/N)');
 
